@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muhammad Daffa Khairu</h1>
-<h3 align="center">Informatics Engineering Student at Universitas Budi Luhur | Aspiring Cybersecurity Specialist & Full-Stack / Mobile Developer</h3>
+<h3 align="center">Informatics Engineering Student | Aspiring Cybersecurity Specialist & Full-Stack / Mobile Developer</h3>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=daffakhairu01&label=Profile%20views&color=0e75b6&style=flat" alt="daffakhairu01" />
